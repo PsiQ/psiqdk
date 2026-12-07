@@ -43,7 +43,6 @@ body:
         ```python
         # minimal reproducible example
         ```
-      render: shell
     validations:
       required: true
   - type: textarea
